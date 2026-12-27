@@ -22,7 +22,7 @@ projects:
 # Built-in options: "light", "dark", "msu-light", "msu-dark"
 # You can also add your own CSS file under static/css/themes/ and
 # use its name here (without the .css extension).
-theme: test_theme
+theme: msu-light
 
 # --- Site metadata ---
 # Used in the HTML <title> tag and browser tab.
