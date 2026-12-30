@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mia Kunath — Data Science and Computational Mathematics Portfolio">
+  <title>Mia Kunath | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">MK<span>.</span></a>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/kunathmi" target="_blank"
+           rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Introduction -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">DATA SCIENCE · COMPUTATIONAL MATHEMATICS</p>
+
+        <h1>Hi, I'm <span>Mia Kunath.</span></h1>
+
+        <p class="hero-description">
+          I combine mathematics, programming, and data science to
+          investigate complex problems and develop meaningful insights.
+        </p>
+
+        <p class="hero-subtitle">
+          Graduate Student · Michigan State University
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">
+            Explore my work
+          </a>
+          <a href="https://github.com/kunathmi"
+             class="button button-outline"
+             target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">BACKGROUND</p>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-description">
+          <p>
+            I am a graduate student at Michigan State University pursuing
+            an MS in Computational Mathematics, Science, and Engineering.
+            I previously earned my BS in Data Science through MSU's
+            Honors College.
+          </p>
+
+          <p>
+            My academic and project experience spans statistical modeling,
+            machine learning, numerical methods, and data visualization.
+            I enjoy combining mathematical foundations with practical
+            programming to explore challenging problems.
+          </p>
+
+          <p>
+            I am particularly interested in applications of data science
+            and machine learning in research, engineering, and other
+            data-intensive fields.
+          </p>
+        </div>
+
+        <div class="about-sidebar">
+          <div class="about-detail">
+            <span>EDUCATION</span>
+            <p>MS Computational Mathematics, Science & Engineering</p>
+            <p>BS Data Science, Honors College</p>
+          </div>
+
+          <div class="about-detail">
+            <span>UNIVERSITY</span>
+            <p>Michigan State University</p>
+          </div>
+
+          <div class="about-detail">
+            <span>AREAS OF INTEREST</span>
+            <p>Machine Learning</p>
+            <p>Statistical Modeling</p>
+            <p>Scientific Computing</p>
+            <p>Data Analysis & Visualization</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects</h2>
+          <p class="section-intro">
+            A selection of academic and independent projects exploring
+            data analysis, statistical methods, and machine learning.
+          </p>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card featured-project">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-category">STATISTICAL MODELING</span>
+            </div>
+
+            <div class="project-image">
+                <img
+                    src="images/cdc_places.png"
+                    alt="CDC PLACES project data visualization">
+            </div>
+
+            <div class="project-content">
+              <h3>County-Level Health Prediction</h3>
+              <div class="project-description">
+
+            <p>
+                <strong>Objective:</strong>
+                Predict county-level fair or poor self-rated health prevalence
+                using 28 correlated health indicators from the CDC PLACES dataset.
+            </p>
+
+            <p>
+                <strong>Approach:</strong>
+                Compared principal component regression (PCR) and LASSO,
+                using PCA and state-grouped cross-validation to evaluate
+                predictive performance.
+            </p>
+
+            <p>
+                <strong>Findings:</strong>
+                Both methods performed similarly under random validation,
+                while state-grouped validation produced higher errors,
+                highlighting the importance of geographic structure.
+            </p>
+
+</div>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>pandas</span>
+                <span>scikit-learn</span>
+                <span>PCA</span>
+                <span>LASSO</span>
+              </div>
+
+              <a href="https://github.com/kunathmi/pca-epidemiology-project"
+                 target="_blank" rel="noopener noreferrer"
+                 class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-category">MACHINE LEARNING</span>
+            </div>
+
+            <div class="project-image">
+                <img
+                    src="images/dance_classification.png"
+                    alt="Dance movement keypoint visualization">
+            </div>
+
+            <div class="project-content">
+              <h3>Dance Style Classification</h3>
+              <div class="project-description">
+
+            <p>
+                <strong>Objective:</strong>
+                Classify Jazz Ballet and House dance styles using
+                human pose keypoints from the AIST++ dataset.
+            </p>
+
+            <p>
+                <strong>Approach:</strong>
+                Engineered movement features from body keypoint sequences
+                and compared supervised classification models.
+            </p>
+
+            <p>
+                <strong>Results:</strong>
+                Logistic regression achieved 91% accuracy, with
+                F1-scores of 0.90 for Jazz Ballet and 0.91 for House.
+            </p>
+
+</div>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>scikit-learn</span>
+                <span>NumPy</span>
+                <span>PCA</span>
+              </div>
+
+              <a href="https://github.com/kunathmi/cmse492_project"
+                 target="_blank" rel="noopener noreferrer"
+                 class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-category">IMAGE CLASSIFICATION</span>
+            </div>
+
+            <div class="project-image">
+                <img
+                     src="images/concrete_cracks.png"
+                     alt="Examples of cracked and non-cracked concrete images">
+            </div>
+
+            <div class="project-content">
+              <h3>Concrete Crack Classification</h3>
+              <div class="project-description">
+
+                <p>
+                    <strong>Objective:</strong>
+                    Classify concrete images as cracked or non-cracked to explore
+                    automated crack detection across surfaces such as walls,
+                    sidewalks, and bridges.
+                </p>
+
+                <p>
+                    <strong>Approach:</strong>
+                    Combined and preprocessed two image datasets, encoded class
+                    labels, and compared logistic regression and random forest
+                    models. Addressed class imbalance and used GridSearchCV
+                    for model tuning.
+                </p>
+
+                <p>
+                    <strong>Results:</strong>
+                    Random forest achieved the strongest overall performance
+                    across the evaluated metrics. Class balancing improved
+                    model reliability and reduced the impact of class imbalance.
+                </p>
+
+</div>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>scikit-learn</span>
+                <span>NumPy</span>
+                <span>Pillow</span>
+              </div>
+
+              <a href="https://github.com/kunathmi/concrete_cracks_project"
+                 target="_blank" rel="noopener noreferrer"
+                 class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <span class="project-category">DATA ANALYSIS</span>
+            </div>
+
+            <div class="project-image">
+                <img
+                    src="images/nyc_matrix.png"
+                    alt="NYC 311 service request data visualization">
+                </div>
+
+            <div class="project-content">
+              <h3>NYC 311 Service Request Analysis</h3>
+              <div class="project-description">
+
+                <p>
+                    <strong>Objective:</strong>
+                    Analyze NYC 311 service requests to explore patterns in
+                    public complaints across boroughs and time periods.
+                </p>
+
+                <p>
+                    <strong>Analysis:</strong>
+                    Cleaned missing values and inconsistencies, performed
+                    exploratory data analysis, and developed visualizations
+                    to examine complaint types and geographic distributions.
+                </p>
+
+                <p>
+                    <strong>Findings:</strong>
+                    Identified patterns in service requests across different
+                    locations and time periods, demonstrating how public
+                    datasets can provide insight into city service demands
+                    and inform resource allocation.
+                </p>
+
+</div>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>pandas</span>
+                <span>AWS</span>
+                <span>Data Visualization</span>
+              </div>
+
+              <a href="https://github.com/kunathmi/aws-nyc311-kunathmi"
+                 target="_blank" rel="noopener noreferrer"
+                 class="project-link">
+                View repository ↗
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Let's connect.</h2>
+      <p>
+        Interested in data science, machine learning, and computational
+        research? I'd love to connect.
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:kunathmi@msu.edu">Email ↗</a>
+        <a href="https://www.linkedin.com/in/mia-kunath"
+           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/kunathmi"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Mia Kunath</span>
+      <span>Michigan State University</span>
+    </div>
+  </footer>
+
+</body>
+</html>
